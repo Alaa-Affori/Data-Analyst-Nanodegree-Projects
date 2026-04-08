@@ -1,6 +1,6 @@
-# Udacity Data Analysis Nanodegree Projects
+# Udacity Data Analyst Nanodegree Projects
 
-This repository contains a collection of data analysis projects completed as part of the **Udacity Data Analysis Nanodegree**.
+This repository contains a collection of data analysis projects completed as part of the **Udacity Data Analyst Nanodegree**.
 
 These projects demonstrate end-to-end data analysis workflows, including data wrangling, exploratory analysis, and data visualization using real-world datasets.
 
